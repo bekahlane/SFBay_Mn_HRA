@@ -3,7 +3,7 @@ This repository contains the data and code associated with the manuscript:
 
 An Open-Source Tool Adapted to Assess Vessel Strike Risk by Vessel Type for Endangered Whales in San Francisco Bay
 Authors: Rebekah S. Lane, Max Czapanskiy, Thomas J. Moore, William Keener, Lisabet M. Hortensius, Jerry Davis, Tim M. Markowitz, Ellen Hines
-Journal: Marine Pollution Bulletin, in submission
+Journal: Journal of Cetacean Research and Management, in submission
 DOI: to be updated upon acceptance
 
 Contents
